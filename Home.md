@@ -1,5 +1,10 @@
 # Project Cluster  
 
+## 2018.02.19  
+* I think I got the covariance and therefore the inverse. Next step to get the partial correlation.  
+* What troubled me is that calculating the inverse of such matrix gave me very different results with numpy, Matlab, and R.  
+* The multiprocessing script was edited to save the calculations into a file straight away.  
+
 ### 2018.02.18  
 * Enabled multiprocessing so processing the normalised matrix should be faster.  
 * Partial correlation matrix, from Euclidean DM or from 19600 genes x 37 tissues?  
