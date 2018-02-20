@@ -1,5 +1,11 @@
 # Project Cluster  
 
+## 2018.02.20  
+* Now that for HPA I have the Euclidean distance and the normalised version, I converted this into an MCL input.  
+* But surprise, surprise, after running MCL on it I got only .... *1* cluster.  
+* So I tried again, but this time I chose a random set of 2000 genes, redid the whole Euclidean distance calculation and normalisation and ran it with MCL, and nada.  
+* Wondered if I should have done 1-val for each normalised so did that and ran MCL, och ingenting igen. Jag undrar varför?! :/  
+
 ## 2018.02.19  
 * I think I got the covariance and therefore the inverse. Next step to get the partial correlation.  
 * What troubled me is that calculating the inverse of such matrix gave me very different results with numpy, Matlab, and R.  
