@@ -1,5 +1,9 @@
 # Project Cluster  
 
+## 2018.02.21  
+* MCL takes in a similarity matrix so defo should do 1-val as otherwise it would have been distance.  
+* The result is the same: just 1 cluster. I have no idea why.  
+
 ## 2018.02.20  
 * Now that for HPA I have the Euclidean distance and the normalised version, I converted this into an MCL input.  
 * But surprise, surprise, after running MCL on it I got only .... *1* cluster.  
