@@ -1,5 +1,9 @@
 # Project Cluster  
 
+## 2018.03.27  
+* I have been overly occupied with lab work until late evenings so have not had much time lately for this project. But Easter is coming up and I have no plans, so coding time!  
+* Have read the papers suggested a while ago but have been struggling to implement the formulae onto the code. Let's see...  
+
 ## 2018.02.21  
 * MCL takes in a similarity matrix so defo should do 1-val as otherwise it would have been distance.  
 * The result is the same: just 1 cluster. I have no idea why.  
