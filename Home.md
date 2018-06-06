@@ -3,6 +3,7 @@
 ## 2018.06.0x  
 * Now that thesis is out of the way, let's focus on this!  
 * Using the top10pc pruning, have managed to get more clusters (which is amazing after all this time)!  
+* Applied thresholding/pruning at 0%, 50%, 90%, 92.5%, 95%, 97.5%, and 99% which gave clusters of different sizes across different metrics!  
 
 ## 2018.03.27  
 * I have been overly occupied with lab work until late evenings so have not had much time lately for this project. But Easter is coming up and I have no plans, so coding time!  
