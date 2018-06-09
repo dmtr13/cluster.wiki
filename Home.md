@@ -1,6 +1,9 @@
 # Project Cluster  
 
-## 2018.06.0x  
+## 2018.06.09  
+* Trying to optimise by applying vector-based calculation wherever possible. If still not quick enough then look into Pypy or Cython.  
+
+## 2018.06.06  
 * Now that thesis is out of the way, let's focus on this!  
 * Using the top10pc pruning, have managed to get more clusters (which is amazing after all this time)!  
 * Applied thresholding/pruning at 0%, 50%, 90%, 92.5%, 95%, 97.5%, and 99% which gave clusters of different sizes across different metrics!  
